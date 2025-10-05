@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+body{
+    font-family: 'Lexend',sans-serif;
+    background-color: #eaf9d9;
+}
+h1,h2{
+    color: #653239;
+}
+#inpt_bx{
+    height: 45vh;
+    width: 98vw;
+    background-color:#e2d4ba;
+    margin: 0 auto;
+    border-radius: 10px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-direction: column;
+}
+#ip_1{
+    display: block;
+}
+#ip_1 button{
+    width: 25%;
+  padding: 10px 16px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #af7a6d;
+  color: white;
+  cursor: pointer;
+  margin: 5%;
+}
+input{
+    border: 2px solid #653239;
+    border-radius: 10px;
+    padding: 10px 25px;
+    background: transparent;
+    max-width: 190px;
+}
+input:active {
+    box-shadow: 2px 2px 15px #653239 inset;
+}
+#ip_2{
+    display: none;
+}
+#ip_2 h2{
+    margin-bottom: 5vh;
+}
+#algs{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+#ip_2 button{
+    width: 25%;
+  padding: 10px 16px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #af7a6d;
+  color: white;
+  cursor: pointer;
+}
+#ip_3{
+    color: #653239;
+    height: 40vh;
+    width: 96vw;
+    display: none;
+}
+#bs, #ss, #is, #ms, #qs, #hs{
+    display: none;
+}
+#ip_4{
+    display: none;
+}
+#ip_4 button{
+  padding: 10px 16px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #af7a6d;
+  color: white;
+  cursor: pointer;
+  margin: 1%;
+}
+#val_bx{
+    height: 49vh;
+    width: 98vw;
+    background-color:#e2d4ba;
+    margin: 0 auto;
+    border-radius: 10px;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+#val_br{
+    height: 95%;
+    width: 100%;
+    position: absolute;
+    bottom: 5%;
+    display: flex;
+    align-items: flex-end;
+}
+#val_bs{
+    height: 5%;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    display: flex;
+}
+.vals{
+    border-radius: 10px;
+    flex: 1;
+    margin: 0 0.5%;
+    transition:all 0.2s ease;
+}
+#val_br .vals{
+    height: 0%;
+    background-color: #653239;
+}
+#val_br .vals.transforming {
+    background-color: #e89005;
+}
+#val_bs .vals{
+    color: white;
+    background-color: #af7a6d;
+}
+button:hover{
+    transform: scale(1.1);
+}
+button:active{
+    transform: scale(0.95);
+}

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sorting_view</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>Sorting view</h1>
+    <div id="inpt_bx">
+        <div id="ip_1">
+            <input id="input" placeholder="Enter values">
+            <button id="nxt_btn">NEXT</button>
+        </div>
+        <div id="ip_2">
+            <h2>select algorithm</h2>
+            <div id="algs">
+                <button>bubble</button>
+                <button>selection</button>
+                <button>insertion</button>
+                <button>merge</button>
+                <button>quick</button>
+                <button>heap</button>
+            </div>
+        </div>
+        <div id="ip_3">
+            <div id='bs' style=" align-items: center;">
+                <div style="flex: 1; margin-right: 2rem;">
+                    <table border="1" cellpadding="6" style="border-collapse: collapse;">
+                        <tr>
+                            <th>Step</th>
+                            <th>Description</th>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>Start from the beginning of the array.</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Compare the first two adjacent elements.</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>If they are in the wrong order, swap them.</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Move to the next pair of adjacent elements and repeat the comparison and swap if needed.</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Continue until reaching the end of the array; now the largest element is at the end.</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Repeat the whole process for the unsorted portion (excluding the last sorted elements).</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>When no swaps are needed in a full pass, the array is sorted.</td>
+                        </tr>
+                    </table>
+                </div>
+                <div style="flex: 1;">
+                    <table border="1" cellpadding="5" style="border-collapse: collapse; min-width: 250px;">
+                        <tr> 
+                            <th>Case</th>
+                            <th>Time Complexity</th>
+                            <th>Space Complexity</th>
+                        </tr>
+                        <tr>
+                            <td>Best</td>
+                            <td>O(n)</td>
+                            <td>O(1)</td>
+                        </tr>
+                        <tr>
+                            <td>Average</td>
+                            <td>O(n<sup>2</sup>)</td>
+                            <td>O(1)</td>
+                        </tr>
+                        <tr>
+                            <td>Worst</td>
+                            <td>O(n<sup>2</sup>)</td>
+                            <td>O(1)</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            <div id='ss'  style=" align-items: center;">
+                <div style="flex: 1; margin-right: 2rem;">
+                    <table border="1" cellpadding="6" style="border-collapse: collapse;">
+                        <tr>
+                            <th>Step</th>
+                            <th>Description</th>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>Start from the beginning of the array.</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Assume the current index as the minimum.</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Scan the remainder of the array to find the actual minimum.</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>If a smaller value is found, remember its index as the new minimum.</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>After scanning, swap the smallest found element with the current position if needed.</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Move to the next index and repeat steps 2 to 5 for the unsorted portion.</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>Continue this process until the entire array is sorted.</td>
+                        </tr>
+                    </table>
+                </div>
+                <div style="flex: 1;">
+                    <table border="1" cellpadding="5" style="border-collapse: collapse; min-width: 250px;">
+                        <tr> 
+                            <th>Case</th>
+                            <th>Time Complexity</th>
+                            <th>Space Complexity</th>
+                        </tr>
+                        <tr>
+                            <td>Best</td>
+                            <td>O(n<sup>2</sup>)</td>
+                            <td>O(1)</td>
+                        </tr>
+                        <tr>
+                            <td>Average</td>
+                            <td>O(n<sup>2</sup>)</td>
+                            <td>O(1)</td>
+                        </tr>
+                        <tr>
+                            <td>Worst</td>
+                            <td>O(n<sup>2</sup>)</td>
+                            <td>O(1)</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            <div id='is'  style=" align-items: center;">
+                <div style="flex: 1; margin-right: 2rem;">
+                    <table border="1" cellpadding="6" style="border-collapse: collapse;">
+                        <tr>
+                            <th>Step</th>
+                            <th>Description</th>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>Start from the beginning of the array (index 1).</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Compare this element with the elements in the sorted portion to its left.</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>If the current element is smaller than any element in the sorted portion, shift the larger elements to the right.</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Insert the current element into its correct position in the sorted portion.</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Move to the next element and repeat steps 2 to 4.</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Continue until all elements have been processed and the entire array is sorted.</td>
+                        </tr>
+                    </table>
+                </div>
+                <div style="flex: 1;">
+                    <table border="1" cellpadding="5" style="border-collapse: collapse; min-width: 250px;">
+                        <tr> 
+                            <th>Case</th>
+                            <th>Time Complexity</th>
+                            <th>Space Complexity</th>
+                        </tr>
+                        <tr>
+                            <td>Best</td>
+                            <td>O(n)</td>
+                            <td>O(1)</td>
+                        </tr>
+                        <tr>
+                            <td>Average</td>
+                            <td>O(n<sup>2</sup>)</td>
+                            <td>O(1)</td>
+                        </tr>
+                        <tr>
+                            <td>Worst</td>
+                            <td>O(n<sup>2</sup>)</td>
+                            <td>O(1)</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            <div id='ms'  style=" align-items: center;">
+                <div style="flex: 1; margin-right: 2rem;">
+                    <table border="1" cellpadding="6" style="border-collapse: collapse;">
+                        <tr>
+                            <th>Step</th>
+                            <th>Description</th>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>Divide the array into two halves recursively until each sub-array contains a single element.</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Sort each sub-array (single-element arrays are considered sorted).</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Merge the sorted sub-arrays to form larger sorted arrays.</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Repeat merging until the entire array is sorted.</td>
+                        </tr>
+                    </table>
+                </div>
+                <div style="flex: 1;">
+                    <table border="1" cellpadding="5" style="border-collapse: collapse; min-width: 250px;">
+                        <tr> 
+                            <th>Case</th>
+                            <th>Time Complexity</th>
+                            <th>Space Complexity</th>
+                        </tr>
+                        <tr>
+                            <td>Best</td>
+                            <td>O(n log n)</td>
+                            <td>O(n)</td>
+                        </tr>
+                        <tr>
+                            <td>Average</td>
+                            <td>O(n log n)</td>
+                            <td>O(n)</td>
+                        </tr>
+                        <tr>
+                            <td>Worst</td>
+                            <td>O(n log n)</td>
+                            <td>O(n)</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            <div id='qs'  style=" align-items: center;">
+                <div style="flex: 1; margin-right: 2rem;">
+                    <table border="1" cellpadding="6" style="border-collapse: collapse;">
+                        <tr>
+                            <th>Step</th>
+                            <th>Description</th>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>Pick a pivot element from the array (commonly the first, last, or a random element).</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Partition the array so that elements smaller than the pivot are placed to its left, and elements greater than the pivot are placed to its right.</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Place the pivot in its correct sorted position.</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Recursively apply steps 1-3 to the sub-arrays on either side of the pivot.</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Repeat the process until all sub-arrays contain only a single element.</td>
+                        </tr>
+                    </table>
+                </div>
+                <div style="flex: 1;">
+                    <table border="1" cellpadding="5" style="border-collapse: collapse; min-width: 250px;">
+                        <tr> 
+                            <th>Case</th>
+                            <th>Time Complexity</th>
+                            <th>Space Complexity</th>
+                        </tr>
+                        <tr>
+                            <td>Best</td>
+                            <td>O(n log n)</td>
+                            <td>O(log n)</td>
+                        </tr>
+                        <tr>
+                            <td>Average</td>
+                            <td>O(n log n)</td>
+                            <td>O(log n)</td>
+                        </tr>
+                        <tr>
+                            <td>Worst</td>
+                            <td>O(n<sup>2</sup>)</td>
+                            <td>O(log n)</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            <div id='hs'  style=" align-items: center;">
+                <div style="flex: 1; margin-right: 2rem;">
+                    <table border="1" cellpadding="6" style="border-collapse: collapse;">
+                        <tr>
+                            <th>Step</th>
+                            <th>Description</th>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>Build a max-heap from the input array. This ensures the largest element is at the root.</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Swap the root element (maximum) with the last element of the heap.</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Reduce the heap size by 1 to exclude the last sorted element.</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Heapify the root of the tree to restore the max-heap property.</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Repeat steps 2-4 until the heap size is reduced to 1.</td>
+                        </tr>
+                    </table>
+                </div>
+                <div style="flex: 1;">
+                    <table border="1" cellpadding="5" style="border-collapse: collapse; min-width: 250px;">
+                        <tr> 
+                            <th>Case</th>
+                            <th>Time Complexity</th>
+                            <th>Space Complexity</th>
+                        </tr>
+                        <tr>
+                            <td>Best</td>
+                            <td>O(n log n)</td>
+                            <td>O(1)</td>
+                        </tr>
+                        <tr>
+                            <td>Average</td>
+                            <td>O(n log n)</td>
+                            <td>O(1)</td>
+                        </tr>
+                        <tr>
+                            <td>Worst</td>
+                            <td>O(n log n)</td>
+                            <td>O(1)</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <div id="ip_4">
+            <button>change algorithm</button>
+            <button>reset</button>
+        </div>
+    </div>
+    <div id="val_bx">
+        <div id="val_br">
+            <!-- vals -->
+        </div>
+        <div id="val_bs">
+            <!-- vals -->
+        </div>
+    </div>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
